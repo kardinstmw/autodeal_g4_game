@@ -78,50 +78,74 @@
     </div>
   </section>
 
-  <!-- Как играть -->
+  <!-- Как играть: на мобильной список с номером слева, на десктопе три колонки -->
   <section id="how" class="border-bottom border-2 py-5">
     <div class="container">
       <h2 class="mb-4">Три действия — и ход сделан</h2>
-      <div class="row g-3">
-        <div class="col-md-4"><div class="border border-2 p-3 h-100"><div class="ph mb-3" style="height: 90px;">[Иллюстрация: фишка идёт по полю]</div><h3 class="h5">1. Выбери шаг</h3><p class="mb-0">Перемести фишку на 1, 2 или 3 клетки. Сколько — решаешь сам.</p></div></div>
-        <div class="col-md-4"><div class="border border-2 p-3 h-100"><div class="ph mb-3" style="height: 90px;">[Иллюстрация: машина и деньги]</div><h3 class="h5">2. Действуй</h3><p class="mb-0">Купи, продай или отремонтируй машину — либо поезжай на доставку.</p></div></div>
-        <div class="col-md-4"><div class="border border-2 p-3 h-100"><div class="ph mb-3" style="height: 90px;">[Иллюстрация: кубок]</div><h3 class="h5">3. Расти</h3><p class="mb-0">Первым набери нужный капитал и забери звание лучшего перекупа.</p></div></div>
+      <div class="row g-4">
+        <div class="col-md-4 d-flex d-md-block gap-3">
+          <div class="ph flex-shrink-0 mb-md-3" style="width: 96px; height: 96px;"><span class="d-md-none">[Фото]</span><span class="d-none d-md-inline">[Иллюстрация: фишка идёт по полю]</span></div>
+          <div><p class="display-4 fw-bold text-secondary mb-0 lh-1">1</p><h3 class="h5 mt-1">Выбери шаг</h3><p class="mb-0">Перемести фишку на 1, 2 или 3 клетки. Сколько — решаешь сам.</p></div>
+        </div>
+        <div class="col-md-4 d-flex d-md-block gap-3">
+          <div class="ph flex-shrink-0 mb-md-3" style="width: 96px; height: 96px;"><span class="d-md-none">[Фото]</span><span class="d-none d-md-inline">[Иллюстрация: машина и деньги]</span></div>
+          <div><p class="display-4 fw-bold text-secondary mb-0 lh-1">2</p><h3 class="h5 mt-1">Действуй</h3><p class="mb-0">Купи, продай или отремонтируй машину — либо поезжай на доставку.</p></div>
+        </div>
+        <div class="col-md-4 d-flex d-md-block gap-3">
+          <div class="ph flex-shrink-0 mb-md-3" style="width: 96px; height: 96px;"><span class="d-md-none">[Фото]</span><span class="d-none d-md-inline">[Иллюстрация: кубок]</span></div>
+          <div><p class="display-4 fw-bold text-secondary mb-0 lh-1">3</p><h3 class="h5 mt-1">Расти</h3><p class="mb-0">Первым набери нужный капитал и забери звание лучшего перекупа.</p></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Фишки игры -->
+  <!-- Фишки игры: зигзаг, фото и текст чередуются -->
   <section class="bg-light border-bottom border-2 py-5">
     <div class="container">
       <h2 class="mb-4">Почему в неё хочется играть снова</h2>
-      <div class="row g-3">
-        <div class="col-md-4"><div class="border border-2 bg-white p-3 h-100"><div class="ph mb-3" style="height: 80px;">[Фото: гонка]</div><h3 class="h5">Гонки со ставками</h3><p class="mb-0">Вызови соперника, подними ставку и рискни — победитель забирает всё.</p></div></div>
-        <div class="col-md-4"><div class="border border-2 bg-white p-3 h-100"><div class="ph mb-3" style="height: 80px;">[Фото: аукцион]</div><h3 class="h5">Аукцион S-класса</h3><p class="mb-0">Самые дорогие машины достаются тому, кто готов торговаться.</p></div></div>
-        <div class="col-md-4"><div class="border border-2 bg-white p-3 h-100"><div class="ph mb-3" style="height: 80px;">[Фото: карты событий]</div><h3 class="h5">Случайные события</h3><p class="mb-0">Неожиданная прибыль или лишние расходы — никогда не знаешь, что выпадет.</p></div></div>
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-md-6"><div class="ph" style="height: 200px;">[Фото: гонка]</div></div>
+        <div class="col-md-6"><h3 class="h4">Гонки со ставками</h3><p class="mb-0">Вызови соперника, подними ставку и рискни — победитель забирает всё.</p></div>
+      </div>
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-md-6 order-md-2"><div class="ph" style="height: 200px;">[Фото: аукцион]</div></div>
+        <div class="col-md-6 order-md-1"><h3 class="h4">Аукцион S-класса</h3><p class="mb-0">Самые дорогие машины достаются тому, кто готов торговаться.</p></div>
+      </div>
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6"><div class="ph" style="height: 200px;">[Фото: карты событий]</div></div>
+        <div class="col-md-6"><h3 class="h4">Случайные события</h3><p class="mb-0">Неожиданная прибыль или лишние расходы — никогда не знаешь, что выпадет.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Что в коробке -->
+  <!-- Что в коробке: одна крупная плитка и три поменьше -->
   <section id="box" class="border-bottom border-2 py-5">
     <div class="container">
       <h2 class="mb-4">Что в коробке</h2>
       <div class="row g-3">
-        <div class="col-6 col-lg-3"><div class="ph" style="height: 110px;">[Игровое поле]</div></div>
-        <div class="col-6 col-lg-3"><div class="ph" style="height: 110px;">[Карты машин D–S, [N] шт.]</div></div>
-        <div class="col-6 col-lg-3"><div class="ph" style="height: 110px;">[Карты дефектов и Event Cards, [N] шт.]</div></div>
-        <div class="col-6 col-lg-3"><div class="ph" style="height: 110px;">[Фишки, деньги, кубик]</div></div>
+        <div class="col-lg-6"><div class="ph h-100" style="min-height: 240px;">[Игровое поле]</div></div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-12"><div class="ph" style="height: 110px;">[Карты машин D–S, [N] шт.]</div></div>
+            <div class="col-6"><div class="ph" style="height: 110px;">[Карты дефектов и Event Cards, [N] шт.]</div></div>
+            <div class="col-6"><div class="ph" style="height: 110px;">[Фишки, деньги, кубик]</div></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Почему предзаказ -->
+  <!-- Почему предзаказ: заголовок слева, карточки справа -->
   <section class="bg-light border-bottom border-2 py-5">
     <div class="container">
-      <h2 class="mb-4">Что вы получите, заказав заранее</h2>
-      <div class="row g-3">
-        <div class="col-md-6"><div class="border border-2 bg-white p-3 h-100"><h3 class="h5">Скидка [X]%</h3><p class="mb-0">Цена предзаказа — 50 € вместо [ЦЕНА ПОСЛЕ ВЫХОДА] €.</p></div></div>
-        <div class="col-md-6"><div class="border border-2 bg-white p-3 h-100"><h3 class="h5">Бонус в подарок</h3><p class="mb-0">[Дополнительная карта или промо-набор только для первых покупателей.]</p></div></div>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-4"><h2 class="mb-0">Что вы получите, заказав заранее</h2></div>
+        <div class="col-lg-8">
+          <div class="row g-3">
+            <div class="col-md-6"><div class="border border-2 bg-white p-3 h-100"><h3 class="h5">Скидка [X]%</h3><p class="mb-0">Цена предзаказа — 50 € вместо [ЦЕНА ПОСЛЕ ВЫХОДА] €.</p></div></div>
+            <div class="col-md-6"><div class="border border-2 bg-white p-3 h-100"><h3 class="h5">Бонус в подарок</h3><p class="mb-0">[Дополнительная карта или промо-набор только для первых покупателей.]</p></div></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -151,7 +175,7 @@
             </div>
             <div class="mb-3">
               <label for="contact" class="form-label fw-bold">Телефон</label>
-              <input type="text" class="form-control form-control-lg" id="contact" placeholder="Укажите номер телефона">
+              <input type="text" class="form-control form-control-lg" id="contact" placeholder="Для связи по доставке">
             </div>
             <button type="submit" class="btn btn-dark btn-lg w-100">Оформить предзаказ</button>
             <p class="text-secondary small mt-2 mb-0">Нажимая кнопку, вы соглашаетесь с условиями предзаказа.</p>
@@ -164,7 +188,9 @@
   <!-- FAQ -->
   <section id="faq" class="bg-light border-bottom border-2 py-5">
     <div class="container">
-      <h2 class="mb-4">Частые вопросы</h2>
+     <div class="row g-4">
+      <div class="col-lg-4"><h2 class="mb-0">Частые вопросы</h2></div>
+      <div class="col-lg-8">
       <div class="accordion" id="faqList">
         <div class="accordion-item">
           <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Когда придёт игра?</button></h3>
@@ -183,6 +209,8 @@
           <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Да, до отправки вы можете отменить предзаказ и получить возврат.</div></div>
         </div>
       </div>
+      </div>
+     </div>
     </div>
   </section>
 
